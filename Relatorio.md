@@ -46,7 +46,24 @@ elif operacao == "4":
         print("Erro: não é possível dividir por zero!")
 
 else:
+
     print("Opção inválida!")
     soluçao produzida e simples pois, envolve operaçoes basicas de artimetica.
+    - Possíveis vulnerabilidades de segurança. 
+    | Vulnerabilidade | Descrição | Possível solução |
+|---|---|---|
+| Entrada inválida | O usuário pode digitar letras em vez de números. | Utilizar `try` e `except`. |
+| Divisão por zero | O usuário pode tentar dividir um número por zero. | Verificar se o divisor é diferente de zero. |
+| Valores muito grandes | O usuário pode inserir números extremamente grandes. | Limitar o tamanho das entradas. |
+| Falta de validação | O programa não verifica todos os dados digitados. | Implementar validações. |
+| Interrupção inesperada | Entradas inválidas podem encerrar o programa com erro. | Tratar exceções. |
+
+| Vulnerabilidade | Descrição | Possível solução |
+
+Exemplos de entradas e saidas
+Escolha uma operação: 1
+Digite o primeiro número: 10
+Digite o segundo número: 5
+
     
     
