@@ -9,17 +9,21 @@
 - https://chatgpt.com/c/6b0ec0bd-bb34-83e8-a4c5-b63266afa82a
 - Comente em seu relatório: como as respostas diferem?
 - difere pelo fato de o teste de turing nao ser utilizado ate hj
+- parte 3
+- prompit
+- faça um programa em phyton que simula uma calculadora
+- ## aparece na tela do usuario 
 - print("===== CALCULADORA PYTHON =====")
-
+## pede ao usuario que digite os numeros que ele quer calcular.
 num1 = float(input("Digite o primeiro número: "))
 num2 = float(input("Digite o segundo número: "))
-
+## pede ao usuario a operaçao que ele quer fazer
 print("\nEscolha a operação:")
 print("1 - Adição (+)")
 print("2 - Subtração (-)")
 print("3 - Multiplicação (*)")
 print("4 - Divisão (/)")
-
+## e imprimido na tela do usuario o resultado da operaçao.
 operacao = input("Digite a opção desejada: ")
 
 if operacao == "1":
@@ -43,3 +47,6 @@ elif operacao == "4":
 
 else:
     print("Opção inválida!")
+    soluçao produzida e simples pois, envolve operaçoes basicas de artimetica.
+    
+    
